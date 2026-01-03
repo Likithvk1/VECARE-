@@ -11,9 +11,10 @@ public class JavaUtility {
 	
 	/**
 	 * 
+	 * @param i 
 	 * @return
 	 */
-	public int generateRandom() {
+	public int generateRandom(int i) {
 		Random r=new Random();
 		int value = r.nextInt(50);
 		return value;
